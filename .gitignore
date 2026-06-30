@@ -1,0 +1,8 @@
+# 1. On ignore absolument tout par défaut (sécurité maximale)
+*
+
+# 2. Mais on autorise EXPLICITEMENT les fichiers nécessaires à Streamlit
+!simulateur.py
+!Master Plan V4.3.md
+!requirements.txt
+!.gitignore
